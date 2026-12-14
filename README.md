@@ -3,6 +3,8 @@
 Compares three truck routes and recommends one, based on the weather the truck will meet at its
 estimated arrival time along the way, the load weight, and the travel time.
 
+Live app: https://truck-weather-routing-three.vercel.app
+
 React, TypeScript, Material UI and MapLibre in front. Django REST Framework behind.
 
 ## Run the API
